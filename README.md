@@ -3,6 +3,7 @@
 #### Repositorio
 https://github.com/bianca-prz/The-C-Team 
 #### Video 
+https://drive.google.com/drive/folders/1D4ufmuAPOAdgiRLuMuP4VWLPKkJMW9OH?usp=sharing
 
 ## 👥 Integrantes
 * **Araujo Ledezma, Pilar** - Legajo: 31527
