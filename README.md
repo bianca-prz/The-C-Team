@@ -1,7 +1,7 @@
 # The C-Team 🚀
 ### 🔗 Enlaces
 #### Repositorio
-
+https://github.com/bianca-prz/The-C-Team 
 #### Video 
 
 ## 👥 Integrantes
